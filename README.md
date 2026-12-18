@@ -1,1 +1,1 @@
-# narkbot
+narkbot.yml
