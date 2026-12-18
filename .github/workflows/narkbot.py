@@ -199,6 +199,9 @@ if __name__ == "__main__":
     name: # optional
     # IDs of the artifacts to download, comma-separated. Either inputs `artifact-ids` or `name` can be used, but not both.
     artifact-ids: # optional
+          if not token or not repos:
+        print("narkbot: set GITHUB_TOKEN and WATCH_REPOS or WATCH_OWNER first", file=sys.stderr)
+        return 2
     # Destination path. Supports basic tilde expansion. Defaults to $GITHUB_WORKSPACE
     path: # optional
     # A glob pattern matching the artifacts that should be downloaded. Ignored if name is specified.
